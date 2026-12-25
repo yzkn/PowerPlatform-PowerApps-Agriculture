@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{87c81eb7-6510-46ac-affe-36d2edfc6653}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form headerdensity="HighWithControls">
+      <tabs>
+        <tab verticallayout="true" id="{0cb8deae-1728-402a-b182-70ac8462ddfc}" IsUserDefined="1">
+          <labels>
+            <label description="全般" languagecode="1041" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{9dfba4d9-ed9f-49a7-bb96-debb590f4e2a}">
+                  <labels>
+                    <label description="全般" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{5e8a8b1a-0188-4f1c-af79-8477b9fef28a}">
+                        <labels>
+                          <label description="Name" languagecode="1041" />
+                        </labels>
+                        <control id="ya_name" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="ya_name" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{fba35c56-056b-420c-bac5-176be3609ca3}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Address" languagecode="1041" />
+                        </labels>
+                        <control id="ya_address" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_address" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{233b93d0-70fc-46b5-b44f-44dbea8d1954}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Area(hectare)" languagecode="1041" />
+                        </labels>
+                        <control id="ya_area_hectare" classid="{C3EFE0C3-0EC6-42BE-8349-CBD9079DFD8E}" datafieldname="ya_area_hectare" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{5a5a2ce8-16df-4a49-bd44-f558631cd01b}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Farmer" languagecode="1041" />
+                        </labels>
+                        <control id="ya_farmer" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_farmer" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{d086f773-4dc0-4439-ac86-e27c54487bb3}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="FarmOwner" languagecode="1041" />
+                        </labels>
+                        <control id="ya_farmowner" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_farmowner" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{7a6383e7-e751-40e7-a7d1-da4acbdb3830}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="PlantVariety" languagecode="1041" />
+                        </labels>
+                        <control id="ya_plantvariety" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_plantvariety" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{fa6c282f-ffb8-4cbf-b73f-4aad271c39ab}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Rank" languagecode="1041" />
+                        </labels>
+                        <control id="ya_rank" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="ya_rank" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{bd4940b0-ba5d-436e-99d3-339b844966f5}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Photo" languagecode="1041" />
+                        </labels>
+                        <control id="ya_photo" classid="{7E548B0D-209C-477B-9DCD-F0F44472381D}" datafieldname="ya_photo" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{134a1fbb-8209-49bd-a882-6af12c527991}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="MapImage" languagecode="1041" />
+                        </labels>
+                        <control id="ya_mapimage" classid="{7E548B0D-209C-477B-9DCD-F0F44472381D}" datafieldname="ya_mapimage" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{05b988ce-5930-46b7-a943-4d582b2cf047}" colspan="1" rowspan="1" visible="false">
+                        <labels>
+                          <label description="所有者" languagecode="1041" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab name="records" verticallayout="true" id="{78aa1f9c-030a-5df3-a3a7-0058771dfc3c}" IsUserDefined="0">
+          <labels><label description="作業と気象" languagecode="1041" /></labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section name="work" id="{27bec3d0-5c93-5e96-bcc3-540cc3447dfe}" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" columns="1" labelwidth="115">
+                  <labels><label description="作業記録" languagecode="1041" /></labels>
+                  <rows>
+                    <row>
+                      <cell id="{d724de1e-3f08-51d2-b438-3a831442541c}" locklevel="0" colspan="1" rowspan="8" showlabel="false">
+                        <labels><label description="作業記録" languagecode="1041" /></labels>
+                        <control id="grid_work" classid="{E7A81278-8635-4D9E-8D4D-59480B391C5B}" indicationOfSubgrid="true">
+                          <parameters>
+                            <ViewId>{94e8f8bb-844e-43e5-8930-f83cbd87c6da}</ViewId>
+                            <IsUserView>false</IsUserView>
+                            <RelationshipName>ya_WorkRecord_ya_Hojo_ya_Hojo</RelationshipName>
+                            <TargetEntityType>ya_workrecord</TargetEntityType>
+                            <AutoExpand>Fixed</AutoExpand>
+                            <EnableQuickFind>false</EnableQuickFind>
+                            <EnableViewPicker>false</EnableViewPicker>
+                            <EnableJumpBar>false</EnableJumpBar>
+                            <ChartGridMode>Grid</ChartGridMode>
+                            <RecordsPerPage>10</RecordsPerPage>
+                          </parameters>
+                        </control>
+                      </cell>
+                    </row>
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                  </rows>
+                </section>
+                <section name="weather" id="{3aa5fa88-3a0f-5163-b40c-a97a55973a60}" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" columns="1" labelwidth="115">
+                  <labels><label description="気象記録" languagecode="1041" /></labels>
+                  <rows>
+                    <row>
+                      <cell id="{666aa794-6437-5f87-be7b-0d49aaeee65e}" locklevel="0" colspan="1" rowspan="8" showlabel="false">
+                        <labels><label description="気象記録" languagecode="1041" /></labels>
+                        <control id="grid_weather" classid="{E7A81278-8635-4D9E-8D4D-59480B391C5B}" indicationOfSubgrid="true">
+                          <parameters>
+                            <ViewId>{455f707b-2b71-4ebd-8e0a-0d323b71a7a1}</ViewId>
+                            <IsUserView>false</IsUserView>
+                            <RelationshipName>ya_weatherrecord_ya_hojo_ya_hojo</RelationshipName>
+                            <TargetEntityType>ya_weatherrecord</TargetEntityType>
+                            <AutoExpand>Fixed</AutoExpand>
+                            <EnableQuickFind>false</EnableQuickFind>
+                            <EnableViewPicker>false</EnableViewPicker>
+                            <EnableJumpBar>false</EnableJumpBar>
+                            <ChartGridMode>Grid</ChartGridMode>
+                            <RecordsPerPage>10</RecordsPerPage>
+                          </parameters>
+                        </control>
+                      </cell>
+                    </row>
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{9308653d-c9a1-4d9e-bd0e-d244a8921333}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{2e873c77-31e6-4564-851a-53fc4789cdcd}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{f4b5f9b6-7b4c-46cf-b370-feec99c3c004}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{d79fcfdc-7a61-4453-b71c-0622db6af162}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{56d26487-a2be-4cb4-a2d4-7a1452623b14}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{c50b0a17-dab4-45f1-93cf-8ccfdfba0f86}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{dab25226-55e6-49a0-9860-b1aa155cd43a}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{cda3f96a-b600-43da-a790-264b46af6e98}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="0" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="情報" languagecode="1041" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="このエンティティ用のフォームです。" languagecode="1041" />
+    </Descriptions>
+  </systemform>
+</forms>
