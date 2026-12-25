@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{455f707b-2b71-4ebd-8e0a-0d323b71a7a1}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ya_id" select="1" icon="1" preview="1">
+        <row name="result" id="ya_weatherrecordid">
+          <cell name="ya_datetime" width="100" />
+          <cell name="ya_hojo" width="150" />
+          <cell name="ya_weathertype" width="100" />
+          <cell name="ya_weathername" width="100" />
+          <cell name="ya_airtemperature" width="100" />
+          <cell name="ya_soiltemperature" width="100" />
+          <cell name="ya_humidity" width="100" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ya_weatherrecord">
+          <attribute name="ya_hojo" />
+          <attribute name="ya_weathertype" />
+          <attribute name="ya_weatherrecordid" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <order attribute="ya_datetime" descending="true" />
+          <attribute name="ya_datetime" />
+          <attribute name="ya_weathername" />
+          <attribute name="ya_airtemperature" />
+          <attribute name="ya_soiltemperature" />
+          <attribute name="ya_humidity" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="アクティブなWeatherRecords" languagecode="1041" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Workflow WorkflowId="{8faa8dec-dc0a-59d6-addd-00d16893a827}" Name="作業期間の確認" Description="終了日が開始日より前の作業記録を保存できないようにする" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <XamlFileName>/Workflows/WorkPeriod-8FAA8DEC-DC0A-59D6-ADDD-00D16893A827.xaml</XamlFileName>
+  <Type>1</Type>
+  <Subprocess>0</Subprocess>
+  <Category>2</Category>
+  <Mode>1</Mode>
+  <Scope>4</Scope>
+  <OnDemand>0</OnDemand>
+  <TriggerOnCreate>0</TriggerOnCreate>
+  <TriggerOnDelete>0</TriggerOnDelete>
+  <AsyncAutodelete>0</AsyncAutodelete>
+  <SyncWorkflowLogOnFailure>0</SyncWorkflowLogOnFailure>
+  <StateCode>1</StateCode>
+  <StatusCode>2</StatusCode>
+  <RunAs>1</RunAs>
+  <IsTransacted>1</IsTransacted>
+  <IntroducedVersion>1.1.0.0</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <BusinessProcessType>0</BusinessProcessType>
+  <IsCustomProcessingStepAllowedForOtherPublishers>1</IsCustomProcessingStepAllowedForOtherPublishers>
+  <ProcessTriggerScope>2</ProcessTriggerScope>
+  <PrimaryEntity>ya_WorkRecord</PrimaryEntity>
+  <LocalizedNames>
+    <LocalizedName languagecode="1041" description="作業期間の確認" />
+  </LocalizedNames>
+  <Descriptions>
+    <Description languagecode="1041" description="終了日が開始日より前の作業記録を保存できないようにする" />
+  </Descriptions>
+  <labels>
+    <steplabels id="{c20b9dca-c345-52a4-a448-fbd3e5a451be}" />
+  </labels>
+</Workflow>
